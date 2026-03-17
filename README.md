@@ -1,16 +1,23 @@
-# React + Vite
+# Food Del - Premium Food Delivery App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack web application built with the **MERN Stack** (MongoDB, Express, React, Node.js) and **Vite**. This project focuses on a seamless, high-end user experience for ordering healthy and fast food.
 
-Currently, two official plugins are available:
+## 🚀 Features (In Progress)
+- **Responsive Navbar:** Built with React and Lucide-React icons.
+- **Premium Branding:** Custom-designed logo and assets.
+- **Modern UI:** Clean layout focusing on a 4:1 healthy-to-fast-food ratio.
+- **MERN Architecture:** (Upcoming) Real-time database and backend integration.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Tech Stack
+- **Frontend:** React.js, Vite, Lucide-React, CSS3
+- **Future Backend:** Node.js, Express.js, MongoDB
 
-## React Compiler
+## 📦 Installation & Setup
+1. Clone the repository.
+2. Navigate to the `front-end` folder.
+3. Run `npm install` to install dependencies.
+4. Run `npm run dev` to start the local development server.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📈 Project Status
+This project is currently in the **Early Development Phase (~10%)**. 
+Currently focusing on UI components and asset management.
