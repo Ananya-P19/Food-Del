@@ -1,0 +1,35 @@
+/* Container for the indicator */
+.veg-non-veg-icon {
+  width: 18px;
+  height: 18px;
+  border: 2px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  background-color: white;
+}
+
+/* Veg Styles */
+.veg {
+  border-color: #0f8a10; /* Green border */
+}
+
+.veg .dot {
+  width: 8px;
+  height: 8px;
+  background-color: #0f8a10; /* Green dot */
+  border-radius: 50%;
+}
+
+/* Non-Veg Styles */
+.non-veg {
+  border-color: #964b00; /* Brown/Maroon border */
+}
+
+.non-veg .dot {
+  width: 8px;
+  height: 8px;
+  background-color: #964b00; /* Brown/Maroon dot */
+  border-radius: 50%;
+}

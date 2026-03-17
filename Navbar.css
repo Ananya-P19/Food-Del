@@ -1,0 +1,72 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #ff4c24; /* Professional food-app orange */
+}
+.logoAssets {
+  width: 150px; 
+  height: auto;
+  object-fit: contain;
+}
+.nav-logo span {
+  color: #494949;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  color: #494949;
+  cursor: pointer; 
+  font-size: 18px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-icon {
+  cursor: pointer;
+  color: #494949;
+}
+
+.navbar-cart-icon {
+  position: relative;
+}
+
+.dot {
+  position: absolute;
+  min-width: 10px;
+  min-height: 10px;
+  background-color: #ff4c24;
+  border-radius: 5px;
+  top: -5px;
+  right: -5px;
+}
+
+button {
+  background: transparent;
+  font-size: 16px;
+  color: #494949;
+  border: 1px solid #ff4c24;
+  padding: 10px 30px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #fff4f2;
+}
